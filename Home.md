@@ -4,7 +4,7 @@ The plugin can calculate price in standard mode or AJAX.
 
 The core of the plugin is the panel in the product configuration.
 Configurations:
-* Size attributes
-* Price attributes
+* Attributes of the size
+* Attributes of the price
 
  
