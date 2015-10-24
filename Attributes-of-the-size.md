@@ -1,3 +1,5 @@
 We must specify the attributes of width, height and depth. 
 The attributes must be created first in the classic mode.
 For each attribute we can specify the minimum or maximum manageable value.
+
+You can specify as the standard price is referred to: perimeter, area or volume. In this mode is support all the standard nop features (tier prices, discount, etc.).
