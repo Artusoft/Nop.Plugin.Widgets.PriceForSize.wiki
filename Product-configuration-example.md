@@ -18,3 +18,8 @@ Now for each value of the attributes you can specify the price:
 * Silk material       € 8 per m2
 * simple border       every € 1 metre of the perimeter
 * Embroidered border  every € 2 metre of the perimeter
+
+The final price of a piece of 1x2 meters in cloth with embroidered wool board will:
+2 (m2) x 6 (€) + 6 (m) x 2 (€) = 24 €
+
+This total will be added to the base price of the product (if any).
