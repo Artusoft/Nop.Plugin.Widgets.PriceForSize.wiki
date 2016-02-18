@@ -9,12 +9,12 @@ In the cue plugin page price management by size.
 In WidthAttributeId I put the name of the width.
 In HeightAttributeId I put the height attribute name.
 
-Optional can impostarela minimum or maximum extent manageable for all sizes.
+Optional can set the minimum or maximum extent manageable for all dimensions.
 Optional can set the minimum billable for the perimeter or area.
 
 Now for each value of the attributes you can specify the price:
-* Material Cotton € 4 per m2
-* Wool material 6 € per m2
-* Silk material € 8 per m2
-* simple border every € 1 m perimeter
-* Embroidered border € 2 per m of the perimeter
+* Material Cotton     € 4 per m2
+* Wool material       € 6 per m2
+* Silk material       € 8 per m2
+* simple border       every € 1 metre of the perimeter
+* Embroidered border  every € 2 metre of the perimeter
